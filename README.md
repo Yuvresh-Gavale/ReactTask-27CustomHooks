@@ -19,6 +19,9 @@ This project demonstrates a reusable custom React hook called `useFetch` that fe
 ## API Used
 https://jsonplaceholder.typicode.com/photos
 
+## Live Preview
+https://reacttask-27.netlify.app/
+
 ## How to Run
 1. Clone or download the project.
 2. Run `npm install`.
