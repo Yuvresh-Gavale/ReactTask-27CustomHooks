@@ -1,4 +1,3 @@
-# ReactTask-27 (Custom Hooks)
 # Task-27: Custom useFetch Hook
 
 ## Project Overview
